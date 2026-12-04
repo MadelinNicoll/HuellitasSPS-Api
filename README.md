@@ -11,5 +11,5 @@ API base desarrollada en C# (.NET 8.0) con Entity Framework Core y SQL Server pa
 ## Evidencia de funcionamiento (`GET /api/especies`)
 Respuesta `200 OK` con el catálogo de especies cargado desde SQL Server:
 
-![Prueba GET /api/especies 200 OK](docs/prueba-get-especies-200.png
+![Prueba GET /api/especies 200 OK](docs/prueba-get-especies-200.png)
 
